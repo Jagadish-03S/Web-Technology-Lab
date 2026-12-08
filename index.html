@@ -758,6 +758,10 @@
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
                         Focus Single Module
                     </button>
+                    <button class="view-btn" id="btnModeCode" onclick="switchMainView('code')">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+                        Code Grid
+                    </button>
                     <button class="view-btn" id="btnModeOverview" onclick="switchMainView('overview')">
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
                         Module Catalog
@@ -816,6 +820,9 @@
                         <span class="card-title">HTML Tags & Personal Profile</span>
                     </div>
                     <div class="card-actions">
+                        <button class="icon-btn" title="View & Copy Code" onclick="openCodeModal('P1.html', 'Program 1: HTML Formatting & Profile')">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+                        </button>
                         <button class="icon-btn" title="Reload Module" onclick="reloadIframe('frameP1')">
                             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 4v6h-6"></path><path d="M1 20v-6h6"></path><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path></svg>
                         </button>
@@ -844,6 +851,9 @@
                         <span class="card-title">College Class Time Table</span>
                     </div>
                     <div class="card-actions">
+                        <button class="icon-btn" title="View & Copy Code" onclick="openCodeModal('P2.html', 'Program 2: College Timetable')">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+                        </button>
                         <button class="icon-btn" title="Reload Module" onclick="reloadIframe('frameP2')">
                             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 4v6h-6"></path><path d="M1 20v-6h6"></path><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path></svg>
                         </button>
@@ -872,6 +882,9 @@
                         <span class="card-title">CSS Selectors Demonstration</span>
                     </div>
                     <div class="card-actions">
+                        <button class="icon-btn" title="View & Copy Code" onclick="openCodeModal('P3.html', 'Program 3: CSS Selectors Showcase')">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+                        </button>
                         <button class="icon-btn" title="Reload Module" onclick="reloadIframe('frameP3')">
                             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 4v6h-6"></path><path d="M1 20v-6h6"></path><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path></svg>
                         </button>
@@ -900,6 +913,9 @@
                         <span class="card-title">Registration Form & Controls</span>
                     </div>
                     <div class="card-actions">
+                        <button class="icon-btn" title="View & Copy Code" onclick="openCodeModal('P4.html', 'Program 4: Registration Form')">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+                        </button>
                         <button class="icon-btn" title="Reload Module" onclick="reloadIframe('frameP4')">
                             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 4v6h-6"></path><path d="M1 20v-6h6"></path><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path></svg>
                         </button>
@@ -951,6 +967,76 @@
                 </div>
             </div>
 
+        </div>
+
+        <!-- ----------------------------------------------------------------- -->
+        <!-- VIEW 1B: CLEAN CODE GRID VIEW (ALL 5 PROGRAMS)                    -->
+        <!-- ----------------------------------------------------------------- -->
+        <div class="multi-grid-view" id="codeGridView" style="display: none;">
+            <div class="module-card">
+                <div class="card-header">
+                    <div class="card-title-group">
+                        <span class="card-badge">P1</span>
+                        <span class="card-title">P1.html — HTML Tags & Profile</span>
+                    </div>
+                    <div class="card-actions">
+                        <button class="icon-btn" title="Copy Code" onclick="copyGridCode('codeGridP1', this)">Copy</button>
+                    </div>
+                </div>
+                <pre style="margin:0; padding:1rem; height:360px; overflow:auto; font-family:'JetBrains Mono', monospace; font-size:0.78rem; line-height:1.5; color:#e2e8f0; background:#0a0e17;"><code id="codeGridP1">Loading...</code></pre>
+            </div>
+
+            <div class="module-card">
+                <div class="card-header">
+                    <div class="card-title-group">
+                        <span class="card-badge">P2</span>
+                        <span class="card-title">P2.html — College Timetable</span>
+                    </div>
+                    <div class="card-actions">
+                        <button class="icon-btn" title="Copy Code" onclick="copyGridCode('codeGridP2', this)">Copy</button>
+                    </div>
+                </div>
+                <pre style="margin:0; padding:1rem; height:360px; overflow:auto; font-family:'JetBrains Mono', monospace; font-size:0.78rem; line-height:1.5; color:#e2e8f0; background:#0a0e17;"><code id="codeGridP2">Loading...</code></pre>
+            </div>
+
+            <div class="module-card">
+                <div class="card-header">
+                    <div class="card-title-group">
+                        <span class="card-badge">P3</span>
+                        <span class="card-title">P3.html — CSS Selectors</span>
+                    </div>
+                    <div class="card-actions">
+                        <button class="icon-btn" title="Copy Code" onclick="copyGridCode('codeGridP3', this)">Copy</button>
+                    </div>
+                </div>
+                <pre style="margin:0; padding:1rem; height:360px; overflow:auto; font-family:'JetBrains Mono', monospace; font-size:0.78rem; line-height:1.5; color:#e2e8f0; background:#0a0e17;"><code id="codeGridP3">Loading...</code></pre>
+            </div>
+
+            <div class="module-card">
+                <div class="card-header">
+                    <div class="card-title-group">
+                        <span class="card-badge">P4</span>
+                        <span class="card-title">P4.html — Registration Form</span>
+                    </div>
+                    <div class="card-actions">
+                        <button class="icon-btn" title="Copy Code" onclick="copyGridCode('codeGridP4', this)">Copy</button>
+                    </div>
+                </div>
+                <pre style="margin:0; padding:1rem; height:360px; overflow:auto; font-family:'JetBrains Mono', monospace; font-size:0.78rem; line-height:1.5; color:#e2e8f0; background:#0a0e17;"><code id="codeGridP4">Loading...</code></pre>
+            </div>
+
+            <div class="module-card">
+                <div class="card-header">
+                    <div class="card-title-group">
+                        <span class="card-badge">P5</span>
+                        <span class="card-title">P5.html — The Daily Chronicle</span>
+                    </div>
+                    <div class="card-actions">
+                        <button class="icon-btn" title="Copy Code" onclick="copyGridCode('codeGridP5', this)">Copy</button>
+                    </div>
+                </div>
+                <pre style="margin:0; padding:1rem; height:360px; overflow:auto; font-family:'JetBrains Mono', monospace; font-size:0.78rem; line-height:1.5; color:#e2e8f0; background:#0a0e17;"><code id="codeGridP5">Loading...</code></pre>
+            </div>
         </div>
 
         <!-- ----------------------------------------------------------------- -->
@@ -1152,10 +1238,12 @@
         // Switch between Multi-Grid, Focus Mode, and Catalog Overview
         function switchMainView(mode) {
             const multiView = document.getElementById('multiGridView');
+            const codeGridView = document.getElementById('codeGridView');
             const focusView = document.getElementById('focusedView');
             const overviewView = document.getElementById('overviewView');
 
             const btnMulti = document.getElementById('btnModeMulti');
+            const btnCode = document.getElementById('btnModeCode');
             const btnFocus = document.getElementById('btnModeFocus');
             const btnOverview = document.getElementById('btnModeOverview');
             const pillAll = document.getElementById('pillAll');
@@ -1166,6 +1254,7 @@
 
             if (mode === 'multi') {
                 multiView.style.display = 'grid';
+                codeGridView.style.display = 'none';
                 focusView.classList.remove('active');
                 focusView.style.display = 'none';
                 overviewView.classList.remove('active');
@@ -1174,8 +1263,20 @@
                 btnMulti.classList.add('active');
                 pillAll.classList.add('active');
                 if (history.replaceState) history.replaceState(null, '', '#multi');
+            } else if (mode === 'code') {
+                multiView.style.display = 'none';
+                codeGridView.style.display = 'grid';
+                focusView.classList.remove('active');
+                focusView.style.display = 'none';
+                overviewView.classList.remove('active');
+                overviewView.style.display = 'none';
+
+                btnCode.classList.add('active');
+                loadCodeGrid();
+                if (history.replaceState) history.replaceState(null, '', '#code');
             } else if (mode === 'focus') {
                 multiView.style.display = 'none';
+                codeGridView.style.display = 'none';
                 focusView.classList.add('active');
                 focusView.style.display = 'flex';
                 overviewView.classList.remove('active');
@@ -1336,6 +1437,36 @@
             navigator.clipboard.writeText(code).then(() => {
                 copyBtn.textContent = 'Copied!';
                 setTimeout(() => { copyBtn.textContent = 'Copy Code'; }, 2000);
+            });
+        }
+
+        let codeGridLoaded = false;
+        async function loadCodeGrid() {
+            if (codeGridLoaded) return;
+            codeGridLoaded = true;
+            const files = [
+                { file: 'P1.html', id: 'codeGridP1' },
+                { file: 'P2.html', id: 'codeGridP2' },
+                { file: 'P3.html', id: 'codeGridP3' },
+                { file: 'P4.html', id: 'codeGridP4' },
+                { file: 'P5.html', id: 'codeGridP5' }
+            ];
+            for (const item of files) {
+                const el = document.getElementById(item.id);
+                try {
+                    const res = await fetch(item.file);
+                    el.textContent = res.ok ? await res.text() : 'Failed to load ' + item.file;
+                } catch {
+                    el.textContent = 'Unable to load ' + item.file;
+                }
+            }
+        }
+
+        function copyGridCode(elementId, btn) {
+            const code = document.getElementById(elementId).textContent;
+            navigator.clipboard.writeText(code).then(() => {
+                btn.textContent = 'Copied!';
+                setTimeout(() => { btn.textContent = 'Copy'; }, 2000);
             });
         }
 
