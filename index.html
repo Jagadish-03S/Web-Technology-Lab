@@ -779,7 +779,7 @@
         <!-- Quick Switcher Bar -->
         <div class="module-selector-bar">
             <button class="module-tab-btn active" id="pillAll" onclick="switchMainView('multi')">
-                <span>⚡ All 4 Modules (Simultaneous)</span>
+                <span>⚡ All 5 Modules (Simultaneous)</span>
             </button>
             <button class="module-tab-btn" id="pillP1" onclick="selectFocusModule('P1.html', 'Program 1: HTML Formatting & Profile', 'Core HTML5 semantic & text tags', this)">
                 <span class="tag">P1</span>
@@ -796,6 +796,10 @@
             <button class="module-tab-btn" id="pillP4" onclick="selectFocusModule('P4.html', 'Program 4: Registration Form', 'Form controls, validation, table layout', this)">
                 <span class="tag">P4</span>
                 <span>Registration Form</span>
+            </button>
+            <button class="module-tab-btn" id="pillP5" onclick="selectFocusModule('P5.html', 'Program 5: The Daily Chronicle', 'Semantic HTML5 newspaper layout', this)">
+                <span class="tag">P5</span>
+                <span>Newspaper Layout</span>
             </button>
         </div>
 
@@ -913,6 +917,37 @@
                 <div class="card-footer">
                     <span>Source: <strong class="file-path">P4.html</strong></span>
                     <span>Inputs, Radio, Checkboxes, Select, Textarea</span>
+                </div>
+            </div>
+
+            <!-- Module 5 Card -->
+            <div class="module-card">
+                <div class="card-header">
+                    <div class="card-title-group">
+                        <span class="card-badge">P5</span>
+                        <span class="card-title">The Daily Chronicle (Newspaper)</span>
+                    </div>
+                    <div class="card-actions">
+                        <button class="icon-btn" title="View & Copy Code" onclick="openCodeModal('P5.html', 'Program 5: The Daily Chronicle')">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+                        </button>
+                        <button class="icon-btn" title="Reload Module" onclick="reloadIframe('frameP5')">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 4v6h-6"></path><path d="M1 20v-6h6"></path><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path></svg>
+                        </button>
+                        <button class="icon-btn" title="Focus View" onclick="selectFocusModule('P5.html', 'Program 5: The Daily Chronicle', 'Semantic HTML5 newspaper layout', document.getElementById('pillP5'))">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" y1="3" x2="14" y2="10"></line><line x1="3" y1="21" x2="10" y2="14"></line></svg>
+                        </button>
+                        <a href="P5.html" target="_blank" class="icon-btn" title="Open Standalone Page">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="card-viewport">
+                    <iframe src="P5.html" id="frameP5" class="card-iframe" title="Module 5 - The Daily Chronicle"></iframe>
+                </div>
+                <div class="card-footer">
+                    <span>Source: <strong class="file-path">P5.html</strong></span>
+                    <span>Header, Nav, Section, Article, Aside, Figure, Footer</span>
                 </div>
             </div>
 
@@ -1038,6 +1073,28 @@
                 </div>
             </div>
 
+            <!-- Summary Card 5 -->
+            <div class="summary-card">
+                <div class="summary-header">
+                    <span class="summary-badge">Module 05</span>
+                    <span style="font-size: 1.5rem;">📰</span>
+                </div>
+                <div class="summary-title">P5.html — The Daily Chronicle</div>
+                <p class="summary-desc">Semantic HTML5 newspaper layout featuring header, navigation bar, main flexbox container with articles, figure caption, sports score table, sidebar aside, and footer.</p>
+                <div class="summary-tags">
+                    <span class="summary-tag">&lt;header&gt;</span>
+                    <span class="summary-tag">&lt;section&gt;</span>
+                    <span class="summary-tag">&lt;article&gt;</span>
+                    <span class="summary-tag">&lt;aside&gt;</span>
+                    <span class="summary-tag">&lt;figure&gt;</span>
+                </div>
+                <div class="summary-actions">
+                    <button class="summary-btn summary-btn-primary" onclick="selectFocusModule('P5.html', 'Program 5: The Daily Chronicle', 'Semantic HTML5 newspaper layout', document.getElementById('pillP5'))">Interactive View</button>
+                    <button class="summary-btn summary-btn-secondary" onclick="openCodeModal('P5.html', 'Program 5: The Daily Chronicle')">Copy Code</button>
+                    <a href="P5.html" target="_blank" class="summary-btn summary-btn-secondary">Open File</a>
+                </div>
+            </div>
+
         </div>
 
         <!-- Deployment Info Banner -->
@@ -1056,7 +1113,7 @@
     <!-- Footer -->
     <footer>
         <p>&copy; 2026 <strong>Jagadish S</strong> &bull; Jain Institute of Technology, Davangere &bull; Web Technology Laboratory</p>
-        <p style="margin-top: 0.35rem; font-size: 0.78rem;">Deployable on GitHub Pages &bull; Each module works independently as <code>P1.html</code>, <code>P2.html</code>, <code>P3.html</code>, <code>P4.html</code></p>
+        <p style="margin-top: 0.35rem; font-size: 0.78rem;">Deployable on GitHub Pages &bull; Each module works independently as <code>P1.html</code>, <code>P2.html</code>, <code>P3.html</code>, <code>P4.html</code>, <code>P5.html</code></p>
     </footer>
 
     <!-- Interactive Script -->
@@ -1232,6 +1289,59 @@
 
         // Also readjust when window resizes
         window.addEventListener('resize', autoResizeFocusFrame);
+    </script>
+
+    <!-- Clean Code Viewer Modal -->
+    <div id="codeModal" style="display:none; position:fixed; inset:0; z-index:1000; background:rgba(0,0,0,0.75); backdrop-filter:blur(6px); align-items:center; justify-content:center; padding:1.5rem;">
+        <div style="background:#111827; border:1px solid rgba(255,255,255,0.12); border-radius:16px; width:100%; max-width:900px; max-height:85vh; display:flex; flex-direction:column; overflow:hidden; box-shadow:0 25px 50px -12px rgba(0,0,0,0.5);">
+            <div style="display:flex; align-items:center; justify-content:space-between; padding:1rem 1.25rem; border-bottom:1px solid rgba(255,255,255,0.08); background:#0f172a;">
+                <span id="codeModalTitle" style="font-weight:700; font-size:1rem; color:#f9fafb;">Source Code</span>
+                <div style="display:flex; gap:0.5rem;">
+                    <button id="copyCodeBtn" onclick="copyModalCode()" style="background:#6366f1; color:#fff; border:none; padding:0.45rem 0.9rem; border-radius:8px; font-weight:600; font-size:0.85rem; cursor:pointer;">Copy Code</button>
+                    <button onclick="closeCodeModal()" style="background:rgba(255,255,255,0.08); color:#e5e7eb; border:none; padding:0.45rem 0.8rem; border-radius:8px; font-weight:600; font-size:0.85rem; cursor:pointer;">Close</button>
+                </div>
+            </div>
+            <pre style="margin:0; padding:1.25rem; overflow:auto; font-family:'JetBrains Mono', monospace; font-size:0.85rem; line-height:1.55; color:#e2e8f0; background:#0a0e17; flex:1;"><code id="codeModalContent">Loading...</code></pre>
+        </div>
+    </div>
+
+    <script>
+        async function openCodeModal(filePath, title) {
+            const modal = document.getElementById('codeModal');
+            const titleEl = document.getElementById('codeModalTitle');
+            const contentEl = document.getElementById('codeModalContent');
+            const copyBtn = document.getElementById('copyCodeBtn');
+
+            titleEl.textContent = title + ' (' + filePath + ')';
+            copyBtn.textContent = 'Copy Code';
+            contentEl.textContent = 'Loading...';
+            modal.style.display = 'flex';
+
+            try {
+                const res = await fetch(filePath);
+                if (!res.ok) throw new Error('Failed to load file');
+                contentEl.textContent = await res.text();
+            } catch (err) {
+                contentEl.textContent = 'Unable to load source code.';
+            }
+        }
+
+        function closeCodeModal() {
+            document.getElementById('codeModal').style.display = 'none';
+        }
+
+        function copyModalCode() {
+            const code = document.getElementById('codeModalContent').textContent;
+            const copyBtn = document.getElementById('copyCodeBtn');
+            navigator.clipboard.writeText(code).then(() => {
+                copyBtn.textContent = 'Copied!';
+                setTimeout(() => { copyBtn.textContent = 'Copy Code'; }, 2000);
+            });
+        }
+
+        document.getElementById('codeModal').addEventListener('click', function(e) {
+            if (e.target === this) closeCodeModal();
+        });
     </script>
 </body>
 </html>
