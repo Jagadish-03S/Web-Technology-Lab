@@ -61,7 +61,7 @@ git push -u origin main
 2. Click **Settings** (top tab) ➔ **Pages** (in the left sidebar under "Code and automation").
 3. Under **Branch**, select `main` branch and `/ (root)` folder.
 4. Click **Save**.
-5. Within 1–2 minutes, your site will be live at:
+5. Within 1–2 minutes, your site will be live at your browser:
    ```
    https://Jagadish-03S.github.io/Web-Technology-Lab/
    ```
