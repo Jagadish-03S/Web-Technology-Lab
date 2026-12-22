@@ -783,7 +783,7 @@
         <!-- Quick Switcher Bar -->
         <div class="module-selector-bar">
             <button class="module-tab-btn active" id="pillAll" onclick="switchMainView('multi')">
-                <span>⚡ All 5 Modules (Simultaneous)</span>
+                <span>⚡ All 10 Modules (Simultaneous)</span>
             </button>
             <button class="module-tab-btn" id="pillP1" onclick="selectFocusModule('P1.html', 'Program 1: HTML Formatting & Profile', 'Core HTML5 semantic & text tags', this)">
                 <span class="tag">P1</span>
@@ -804,6 +804,26 @@
             <button class="module-tab-btn" id="pillP5" onclick="selectFocusModule('P5.html', 'Program 5: The Daily Chronicle', 'Semantic HTML5 newspaper layout', this)">
                 <span class="tag">P5</span>
                 <span>Newspaper Layout</span>
+            </button>
+            <button class="module-tab-btn" id="pillP6" onclick="selectFocusModule('P6.html', 'Program 6: Simple Calculator', 'HTML, CSS Grid, and JavaScript calculator', this)">
+                <span class="tag">P6</span>
+                <span>Calculator</span>
+            </button>
+            <button class="module-tab-btn" id="pillP7" onclick="selectFocusModule('P7.html', 'Program 7: JSON/CSV & Hash Generator', 'JSON/CSV conversion and SHA-256 hashing with CryptoJS', this)">
+                <span class="tag">P7</span>
+                <span>JSON/CSV &amp; Hash</span>
+            </button>
+            <button class="module-tab-btn" id="pillP8" onclick="selectFocusModule('P8.html', 'Program 8: PHP Visitor Counter & Student Sorting', 'PHP/MySQL output simulation with source files in P8/', this)">
+                <span class="tag">P8</span>
+                <span>PHP &amp; Sorting</span>
+            </button>
+            <button class="module-tab-btn" id="pillP9" onclick="selectFocusModule('P9.html', 'Program 9: jQuery Append, Animate & Color', 'DOM append, box animation, and dynamic color transition', this)">
+                <span class="tag">P9</span>
+                <span>jQuery Effects</span>
+            </button>
+            <button class="module-tab-btn" id="pillP10" onclick="selectFocusModule('P10.html', 'Program 10: JavaScript with AJAX', 'Simulated AJAX operations, getJSON, and parseJSON', this)">
+                <span class="tag">P10</span>
+                <span>AJAX Demo</span>
             </button>
         </div>
 
@@ -967,10 +987,165 @@
                 </div>
             </div>
 
+            <!-- Module 6 Card -->
+            <div class="module-card">
+                <div class="card-header">
+                    <div class="card-title-group">
+                        <span class="card-badge">P6</span>
+                        <span class="card-title">Simple Calculator</span>
+                    </div>
+                    <div class="card-actions">
+                        <button class="icon-btn" title="View & Copy Code" onclick="openCodeModal('P6.html', 'Program 6: Simple Calculator')">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+                        </button>
+                        <button class="icon-btn" title="Reload Module" onclick="reloadIframe('frameP6')">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 4v6h-6"></path><path d="M1 20v-6h6"></path><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path></svg>
+                        </button>
+                        <button class="icon-btn" title="Focus View" onclick="selectFocusModule('P6.html', 'Program 6: Simple Calculator', 'HTML, CSS Grid, and JavaScript calculator', document.getElementById('pillP6'))">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" y1="3" x2="14" y2="10"></line><line x1="3" y1="21" x2="10" y2="14"></line></svg>
+                        </button>
+                        <a href="P6.html" target="_blank" class="icon-btn" title="Open Standalone Page">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="card-viewport">
+                    <iframe src="P6.html" id="frameP6" class="card-iframe" title="Module 6 - Simple Calculator"></iframe>
+                </div>
+                <div class="card-footer">
+                    <span>Source: <strong class="file-path">P6.html</strong></span>
+                    <span>Arithmetic, Power, Mod, Sqrt, Square</span>
+                </div>
+            </div>
+
+            <!-- Module 7 Card -->
+            <div class="module-card">
+                <div class="card-header">
+                    <div class="card-title-group">
+                        <span class="card-badge">P7</span>
+                        <span class="card-title">JSON/CSV Converter &amp; Hash Generator</span>
+                    </div>
+                    <div class="card-actions">
+                        <button class="icon-btn" title="View & Copy Code" onclick="openCodeModal('P7.html', 'Program 7: JSON/CSV & Hash Generator')">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+                        </button>
+                        <button class="icon-btn" title="Reload Module" onclick="reloadIframe('frameP7')">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 4v6h-6"></path><path d="M1 20v-6h6"></path><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path></svg>
+                        </button>
+                        <button class="icon-btn" title="Focus View" onclick="selectFocusModule('P7.html', 'Program 7: JSON/CSV & Hash Generator', 'JSON/CSV conversion and SHA-256 hashing with CryptoJS', document.getElementById('pillP7'))">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" y1="3" x2="14" y2="10"></line><line x1="3" y1="21" x2="10" y2="14"></line></svg>
+                        </button>
+                        <a href="P7.html" target="_blank" class="icon-btn" title="Open Standalone Page">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="card-viewport">
+                    <iframe src="P7.html" id="frameP7" class="card-iframe" title="Module 7 - JSON/CSV Converter and Hash Generator"></iframe>
+                </div>
+                <div class="card-footer">
+                    <span>Source: <strong class="file-path">P7.html</strong></span>
+                    <span>JSON, Date, CSV, CryptoJS SHA-256</span>
+                </div>
+            </div>
+
+            <!-- Module 8 Card -->
+            <div class="module-card">
+                <div class="card-header">
+                    <div class="card-title-group">
+                        <span class="card-badge">P8</span>
+                        <span class="card-title">PHP Visitor Counter &amp; Student Sorting</span>
+                    </div>
+                    <div class="card-actions">
+                        <button class="icon-btn" title="View & Copy PHP/SQL Code" onclick="openCodeModal('P8/student_records.php', 'Program 8: Student Records (PHP)')">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+                        </button>
+                        <button class="icon-btn" title="Reload Module" onclick="reloadIframe('frameP8')">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 4v6h-6"></path><path d="M1 20v-6h6"></path><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path></svg>
+                        </button>
+                        <button class="icon-btn" title="Focus View" onclick="selectFocusModule('P8.html', 'Program 8: PHP Visitor Counter & Student Sorting', 'PHP/MySQL output simulation with source files in P8/', document.getElementById('pillP8'))">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" y1="3" x2="14" y2="10"></line><line x1="3" y1="21" x2="10" y2="14"></line></svg>
+                        </button>
+                        <a href="P8.html" target="_blank" class="icon-btn" title="Open Standalone Page">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="card-viewport">
+                    <iframe src="P8.html" id="frameP8" class="card-iframe" title="Module 8 - PHP Visitor Counter and Student Record Sorting"></iframe>
+                </div>
+                <div class="card-footer">
+                    <span>Source: <strong class="file-path">P8.html &amp; P8/*</strong></span>
+                    <span>Counter, Selection Sort, MySQL Script</span>
+                </div>
+            </div>
+
+            <!-- Module 9 Card -->
+            <div class="module-card">
+                <div class="card-header">
+                    <div class="card-title-group">
+                        <span class="card-badge">P9</span>
+                        <span class="card-title">jQuery Append, Animate &amp; Color</span>
+                    </div>
+                    <div class="card-actions">
+                        <button class="icon-btn" title="View & Copy Code" onclick="openCodeModal('P9.html', 'Program 9: jQuery Append, Animate & Color')">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+                        </button>
+                        <button class="icon-btn" title="Reload Module" onclick="reloadIframe('frameP9')">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 4v6h-6"></path><path d="M1 20v-6h6"></path><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path></svg>
+                        </button>
+                        <button class="icon-btn" title="Focus View" onclick="selectFocusModule('P9.html', 'Program 9: jQuery Append, Animate & Color', 'DOM append, box animation, and dynamic color transition', document.getElementById('pillP9'))">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" y1="3" x2="14" y2="10"></line><line x1="3" y1="21" x2="10" y2="14"></line></svg>
+                        </button>
+                        <a href="P9.html" target="_blank" class="icon-btn" title="Open Standalone Page">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="card-viewport">
+                    <iframe src="P9.html" id="frameP9" class="card-iframe" title="Module 9 - jQuery Append, Animate and Color Change"></iframe>
+                </div>
+                <div class="card-footer">
+                    <span>Source: <strong class="file-path">P9.html</strong></span>
+                    <span>jQuery .append(), .animate(), RGB step</span>
+                </div>
+            </div>
+
+            <!-- Module 10 Card -->
+            <div class="module-card">
+                <div class="card-header">
+                    <div class="card-title-group">
+                        <span class="card-badge">P10</span>
+                        <span class="card-title">JavaScript with AJAX</span>
+                    </div>
+                    <div class="card-actions">
+                        <button class="icon-btn" title="View & Copy Code" onclick="openCodeModal('P10.html', 'Program 10: JavaScript with AJAX')">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+                        </button>
+                        <button class="icon-btn" title="Reload Module" onclick="reloadIframe('frameP10')">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 4v6h-6"></path><path d="M1 20v-6h6"></path><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path></svg>
+                        </button>
+                        <button class="icon-btn" title="Focus View" onclick="selectFocusModule('P10.html', 'Program 10: JavaScript with AJAX', 'Simulated AJAX operations, getJSON, and parseJSON', document.getElementById('pillP10'))">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" y1="3" x2="14" y2="10"></line><line x1="3" y1="21" x2="10" y2="14"></line></svg>
+                        </button>
+                        <a href="P10.html" target="_blank" class="icon-btn" title="Open Standalone Page">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="card-viewport">
+                    <iframe src="P10.html" id="frameP10" class="card-iframe" title="Module 10 - JavaScript with AJAX"></iframe>
+                </div>
+                <div class="card-footer">
+                    <span>Source: <strong class="file-path">P10.html</strong></span>
+                    <span>Deferred, getJSON, parseJSON</span>
+                </div>
+            </div>
+
         </div>
 
         <!-- ----------------------------------------------------------------- -->
-        <!-- VIEW 1B: CLEAN CODE GRID VIEW (ALL 5 PROGRAMS)                    -->
+        <!-- VIEW 1B: CLEAN CODE GRID VIEW (ALL 10 PROGRAMS)                   -->
         <!-- ----------------------------------------------------------------- -->
         <div class="multi-grid-view" id="codeGridView" style="display: none;">
             <div class="module-card">
@@ -1036,6 +1211,97 @@
                     </div>
                 </div>
                 <pre style="margin:0; padding:1rem; height:360px; overflow:auto; font-family:'JetBrains Mono', monospace; font-size:0.78rem; line-height:1.5; color:#e2e8f0; background:#0a0e17;"><code id="codeGridP5">Loading...</code></pre>
+            </div>
+
+            <div class="module-card">
+                <div class="card-header">
+                    <div class="card-title-group">
+                        <span class="card-badge">P6</span>
+                        <span class="card-title">P6.html — Simple Calculator</span>
+                    </div>
+                    <div class="card-actions">
+                        <button class="icon-btn" title="Copy Code" onclick="copyGridCode('codeGridP6', this)">Copy</button>
+                    </div>
+                </div>
+                <pre style="margin:0; padding:1rem; height:360px; overflow:auto; font-family:'JetBrains Mono', monospace; font-size:0.78rem; line-height:1.5; color:#e2e8f0; background:#0a0e17;"><code id="codeGridP6">Loading...</code></pre>
+            </div>
+
+            <div class="module-card">
+                <div class="card-header">
+                    <div class="card-title-group">
+                        <span class="card-badge">P7</span>
+                        <span class="card-title">P7.html — JSON/CSV &amp; Hash Generator</span>
+                    </div>
+                    <div class="card-actions">
+                        <button class="icon-btn" title="Copy Code" onclick="copyGridCode('codeGridP7', this)">Copy</button>
+                    </div>
+                </div>
+                <pre style="margin:0; padding:1rem; height:360px; overflow:auto; font-family:'JetBrains Mono', monospace; font-size:0.78rem; line-height:1.5; color:#e2e8f0; background:#0a0e17;"><code id="codeGridP7">Loading...</code></pre>
+            </div>
+
+            <div class="module-card">
+                <div class="card-header">
+                    <div class="card-title-group">
+                        <span class="card-badge">P8a</span>
+                        <span class="card-title">P8/index.php — Visitor Counter</span>
+                    </div>
+                    <div class="card-actions">
+                        <button class="icon-btn" title="Copy Code" onclick="copyGridCode('codeGridP8Index', this)">Copy</button>
+                    </div>
+                </div>
+                <pre style="margin:0; padding:1rem; height:360px; overflow:auto; font-family:'JetBrains Mono', monospace; font-size:0.78rem; line-height:1.5; color:#e2e8f0; background:#0a0e17;"><code id="codeGridP8Index">Loading...</code></pre>
+            </div>
+
+            <div class="module-card">
+                <div class="card-header">
+                    <div class="card-title-group">
+                        <span class="card-badge">P8b</span>
+                        <span class="card-title">P8/student_records.php — Selection Sort</span>
+                    </div>
+                    <div class="card-actions">
+                        <button class="icon-btn" title="Copy Code" onclick="copyGridCode('codeGridP8Records', this)">Copy</button>
+                    </div>
+                </div>
+                <pre style="margin:0; padding:1rem; height:360px; overflow:auto; font-family:'JetBrains Mono', monospace; font-size:0.78rem; line-height:1.5; color:#e2e8f0; background:#0a0e17;"><code id="codeGridP8Records">Loading...</code></pre>
+            </div>
+
+            <div class="module-card">
+                <div class="card-header">
+                    <div class="card-title-group">
+                        <span class="card-badge">P8c</span>
+                        <span class="card-title">P8/weblab.sql — Database Script</span>
+                    </div>
+                    <div class="card-actions">
+                        <button class="icon-btn" title="Copy Code" onclick="copyGridCode('codeGridP8Sql', this)">Copy</button>
+                    </div>
+                </div>
+                <pre style="margin:0; padding:1rem; height:360px; overflow:auto; font-family:'JetBrains Mono', monospace; font-size:0.78rem; line-height:1.5; color:#e2e8f0; background:#0a0e17;"><code id="codeGridP8Sql">Loading...</code></pre>
+            </div>
+
+            <div class="module-card">
+                <div class="card-header">
+                    <div class="card-title-group">
+                        <span class="card-badge">P9</span>
+                        <span class="card-title">P9.html — jQuery Append &amp; Animate</span>
+                    </div>
+                    <div class="card-actions">
+                        <button class="icon-btn" title="Copy Code" onclick="copyGridCode('codeGridP9', this)">Copy</button>
+                    </div>
+                </div>
+                <pre style="margin:0; padding:1rem; height:360px; overflow:auto; font-family:'JetBrains Mono', monospace; font-size:0.78rem; line-height:1.5; color:#e2e8f0; background:#0a0e17;"><code id="codeGridP9">Loading...</code></pre>
+            </div>
+
+            <div class="module-card">
+                <div class="card-header">
+                    <div class="card-title-group">
+                        <span class="card-badge">P10</span>
+                        <span class="card-title">P10.html — JavaScript with AJAX</span>
+                    </div>
+                    <div class="card-actions">
+                        <button class="icon-btn" title="Copy Code" onclick="copyGridCode('codeGridP10', this)">Copy</button>
+                    </div>
+                </div>
+                <pre style="margin:0; padding:1rem; height:360px; overflow:auto; font-family:'JetBrains Mono', monospace; font-size:0.78rem; line-height:1.5; color:#e2e8f0; background:#0a0e17;"><code id="codeGridP10">Loading...</code></pre>
             </div>
         </div>
 
@@ -1160,7 +1426,7 @@
             </div>
 
             <!-- Summary Card 5 -->
-            <div class="summary-card">
+            <div class="module-summary-card">
                 <div class="summary-header">
                     <span class="summary-badge">Module 05</span>
                     <span style="font-size: 1.5rem;">📰</span>
@@ -1178,6 +1444,111 @@
                     <button class="summary-btn summary-btn-primary" onclick="selectFocusModule('P5.html', 'Program 5: The Daily Chronicle', 'Semantic HTML5 newspaper layout', document.getElementById('pillP5'))">Interactive View</button>
                     <button class="summary-btn summary-btn-secondary" onclick="openCodeModal('P5.html', 'Program 5: The Daily Chronicle')">Copy Code</button>
                     <a href="P5.html" target="_blank" class="summary-btn summary-btn-secondary">Open File</a>
+                </div>
+            </div>
+
+            <!-- Summary Card 6 -->
+            <div class="module-summary-card">
+                <div class="summary-header">
+                    <span class="summary-badge">Module 06</span>
+                    <span style="font-size: 1.5rem;">🧮</span>
+                </div>
+                <div class="summary-title">P6.html — Simple Calculator</div>
+                <p class="summary-desc">Interactive calculator built with HTML, CSS Grid, and JavaScript supporting addition, subtraction, multiplication, division, modulo, power, square root, square, and clear.</p>
+                <div class="summary-tags">
+                    <span class="summary-tag">CSS Grid</span>
+                    <span class="summary-tag">JavaScript</span>
+                    <span class="summary-tag">Math.pow</span>
+                    <span class="summary-tag">Math.sqrt</span>
+                </div>
+                <div class="summary-actions">
+                    <button class="summary-btn summary-btn-primary" onclick="selectFocusModule('P6.html', 'Program 6: Simple Calculator', 'HTML, CSS Grid, and JavaScript calculator', document.getElementById('pillP6'))">Interactive View</button>
+                    <button class="summary-btn summary-btn-secondary" onclick="openCodeModal('P6.html', 'Program 6: Simple Calculator')">Copy Code</button>
+                    <a href="P6.html" target="_blank" class="summary-btn summary-btn-secondary">Open File</a>
+                </div>
+            </div>
+
+            <!-- Summary Card 7 -->
+            <div class="module-summary-card">
+                <div class="summary-header">
+                    <span class="summary-badge">Module 07</span>
+                    <span style="font-size: 1.5rem;">🔄</span>
+                </div>
+                <div class="summary-title">P7.html — JSON/CSV &amp; Hash Generator</div>
+                <p class="summary-desc">Multi-utility web app to convert JSON to JS objects, JSON date strings to Date objects, JSON to CSV and back, and generate SHA-256 hashes using CryptoJS.</p>
+                <div class="summary-tags">
+                    <span class="summary-tag">JSON.parse</span>
+                    <span class="summary-tag">CSV</span>
+                    <span class="summary-tag">Date</span>
+                    <span class="summary-tag">CryptoJS SHA-256</span>
+                </div>
+                <div class="summary-actions">
+                    <button class="summary-btn summary-btn-primary" onclick="selectFocusModule('P7.html', 'Program 7: JSON/CSV & Hash Generator', 'JSON/CSV conversion and SHA-256 hashing with CryptoJS', document.getElementById('pillP7'))">Interactive View</button>
+                    <button class="summary-btn summary-btn-secondary" onclick="openCodeModal('P7.html', 'Program 7: JSON/CSV & Hash Generator')">Copy Code</button>
+                    <a href="P7.html" target="_blank" class="summary-btn summary-btn-secondary">Open File</a>
+                </div>
+            </div>
+
+            <!-- Summary Card 8 -->
+            <div class="module-summary-card">
+                <div class="summary-header">
+                    <span class="summary-badge">Module 08</span>
+                    <span style="font-size: 1.5rem;">🐘</span>
+                </div>
+                <div class="summary-title">P8.html &amp; P8/ — PHP Visitor Counter &amp; Sorting</div>
+                <p class="summary-desc">Includes the complete PHP visitor counter (<code>index.php</code>), MySQL student selection sort (<code>student_records.php</code>), SQL script (<code>weblab.sql</code>), and a live browser simulation.</p>
+                <div class="summary-tags">
+                    <span class="summary-tag">PHP</span>
+                    <span class="summary-tag">MySQL</span>
+                    <span class="summary-tag">Selection Sort</span>
+                    <span class="summary-tag">Visitor Counter</span>
+                </div>
+                <div class="summary-actions">
+                    <button class="summary-btn summary-btn-primary" onclick="selectFocusModule('P8.html', 'Program 8: PHP Visitor Counter & Student Sorting', 'PHP/MySQL output simulation with source files in P8/', document.getElementById('pillP8'))">Interactive View</button>
+                    <button class="summary-btn summary-btn-secondary" onclick="openCodeModal('P8/student_records.php', 'Program 8: Student Records (PHP)')">PHP Code</button>
+                    <a href="P8.html" target="_blank" class="summary-btn summary-btn-secondary">Open File</a>
+                </div>
+            </div>
+
+            <!-- Summary Card 9 -->
+            <div class="module-summary-card">
+                <div class="summary-header">
+                    <span class="summary-badge">Module 09</span>
+                    <span style="font-size: 1.5rem;">✨</span>
+                </div>
+                <div class="summary-title">P9.html — jQuery Append, Animate &amp; Color</div>
+                <p class="summary-desc">Demonstrates jQuery DOM manipulation (<code>.append()</code>), smooth box animation with size and opacity changes, and dynamic RGB background color animation using the step callback.</p>
+                <div class="summary-tags">
+                    <span class="summary-tag">jQuery</span>
+                    <span class="summary-tag">.append()</span>
+                    <span class="summary-tag">.animate()</span>
+                    <span class="summary-tag">RGB step</span>
+                </div>
+                <div class="summary-actions">
+                    <button class="summary-btn summary-btn-primary" onclick="selectFocusModule('P9.html', 'Program 9: jQuery Append, Animate & Color', 'DOM append, box animation, and dynamic color transition', document.getElementById('pillP9'))">Interactive View</button>
+                    <button class="summary-btn summary-btn-secondary" onclick="openCodeModal('P9.html', 'Program 9: jQuery Append, Animate & Color')">Copy Code</button>
+                    <a href="P9.html" target="_blank" class="summary-btn summary-btn-secondary">Open File</a>
+                </div>
+            </div>
+
+            <!-- Summary Card 10 -->
+            <div class="module-summary-card">
+                <div class="summary-header">
+                    <span class="summary-badge">Module 10</span>
+                    <span style="font-size: 1.5rem;">⚡</span>
+                </div>
+                <div class="summary-title">P10.html — JavaScript with AJAX</div>
+                <p class="summary-desc">Showcases Ajax-like asynchronous operations without jQuery, with jQuery <code>$.Deferred()</code>, simulated <code>getJSON()</code>, and JSON parsing using <code>$.parseJSON()</code>.</p>
+                <div class="summary-tags">
+                    <span class="summary-tag">AJAX</span>
+                    <span class="summary-tag">$.Deferred</span>
+                    <span class="summary-tag">getJSON</span>
+                    <span class="summary-tag">$.parseJSON</span>
+                </div>
+                <div class="summary-actions">
+                    <button class="summary-btn summary-btn-primary" onclick="selectFocusModule('P10.html', 'Program 10: JavaScript with AJAX', 'Simulated AJAX operations, getJSON, and parseJSON', document.getElementById('pillP10'))">Interactive View</button>
+                    <button class="summary-btn summary-btn-secondary" onclick="openCodeModal('P10.html', 'Program 10: JavaScript with AJAX')">Copy Code</button>
+                    <a href="P10.html" target="_blank" class="summary-btn summary-btn-secondary">Open File</a>
                 </div>
             </div>
 
@@ -1199,7 +1570,7 @@
     <!-- Footer -->
     <footer>
         <p>&copy; 2026 <strong>Jagadish S</strong> &bull; Jain Institute of Technology, Davangere &bull; Web Technology Laboratory</p>
-        <p style="margin-top: 0.35rem; font-size: 0.78rem;">Deployable on GitHub Pages &bull; Each module works independently as <code>P1.html</code>, <code>P2.html</code>, <code>P3.html</code>, <code>P4.html</code>, <code>P5.html</code></p>
+        <p style="margin-top: 0.35rem; font-size: 0.78rem;">Deployable on GitHub Pages &bull; Modules: <code>P1.html</code> &ndash; <code>P10.html</code> (plus <code>P8/*.php</code> &amp; <code>P8/weblab.sql</code>)</p>
     </footer>
 
     <!-- Interactive Script -->
@@ -1289,15 +1660,22 @@
                 if (!activePill || activePill.id === 'pillAll') {
                     const frame = document.getElementById('focusFrame');
                     const src = (frame && frame.getAttribute('src')) || 'P1.html';
-                    if (src.includes('P2')) document.getElementById('pillP2')?.classList.add('active');
-                    else if (src.includes('P3')) document.getElementById('pillP3')?.classList.add('active');
+                    if (src.includes('P10')) document.getElementById('pillP10')?.classList.add('active');
+                    else if (src.includes('P9')) document.getElementById('pillP9')?.classList.add('active');
+                    else if (src.includes('P8')) document.getElementById('pillP8')?.classList.add('active');
+                    else if (src.includes('P7')) document.getElementById('pillP7')?.classList.add('active');
+                    else if (src.includes('P6')) document.getElementById('pillP6')?.classList.add('active');
+                    else if (src.includes('P5')) document.getElementById('pillP5')?.classList.add('active');
                     else if (src.includes('P4')) document.getElementById('pillP4')?.classList.add('active');
+                    else if (src.includes('P3')) document.getElementById('pillP3')?.classList.add('active');
+                    else if (src.includes('P2')) document.getElementById('pillP2')?.classList.add('active');
                     else document.getElementById('pillP1')?.classList.add('active');
                 }
 
                 autoResizeFocusFrame();
             } else if (mode === 'overview') {
                 multiView.style.display = 'none';
+                codeGridView.style.display = 'none';
                 focusView.classList.remove('active');
                 focusView.style.display = 'none';
                 overviewView.classList.add('active');
@@ -1381,6 +1759,20 @@
                 selectFocusModule('P3.html', 'Program 3: CSS Selectors Showcase', 'Adjacent sibling, attribute, pseudo selectors', document.getElementById('pillP3'));
             } else if (hash === '#p4') {
                 selectFocusModule('P4.html', 'Program 4: Registration Form', 'Form controls, validation, table layout', document.getElementById('pillP4'));
+            } else if (hash === '#p5') {
+                selectFocusModule('P5.html', 'Program 5: The Daily Chronicle', 'Semantic HTML5 newspaper layout', document.getElementById('pillP5'));
+            } else if (hash === '#p6') {
+                selectFocusModule('P6.html', 'Program 6: Simple Calculator', 'HTML, CSS Grid, and JavaScript calculator', document.getElementById('pillP6'));
+            } else if (hash === '#p7') {
+                selectFocusModule('P7.html', 'Program 7: JSON/CSV & Hash Generator', 'JSON/CSV conversion and SHA-256 hashing with CryptoJS', document.getElementById('pillP7'));
+            } else if (hash === '#p8') {
+                selectFocusModule('P8.html', 'Program 8: PHP Visitor Counter & Student Sorting', 'PHP/MySQL output simulation with source files in P8/', document.getElementById('pillP8'));
+            } else if (hash === '#p9') {
+                selectFocusModule('P9.html', 'Program 9: jQuery Append, Animate & Color', 'DOM append, box animation, and dynamic color transition', document.getElementById('pillP9'));
+            } else if (hash === '#p10') {
+                selectFocusModule('P10.html', 'Program 10: JavaScript with AJAX', 'Simulated AJAX operations, getJSON, and parseJSON', document.getElementById('pillP10'));
+            } else if (hash === '#code') {
+                switchMainView('code');
             } else if (hash === '#overview') {
                 switchMainView('overview');
             } else {
@@ -1449,7 +1841,14 @@
                 { file: 'P2.html', id: 'codeGridP2' },
                 { file: 'P3.html', id: 'codeGridP3' },
                 { file: 'P4.html', id: 'codeGridP4' },
-                { file: 'P5.html', id: 'codeGridP5' }
+                { file: 'P5.html', id: 'codeGridP5' },
+                { file: 'P6.html', id: 'codeGridP6' },
+                { file: 'P7.html', id: 'codeGridP7' },
+                { file: 'P8/index.php', id: 'codeGridP8Index' },
+                { file: 'P8/student_records.php', id: 'codeGridP8Records' },
+                { file: 'P8/weblab.sql', id: 'codeGridP8Sql' },
+                { file: 'P9.html', id: 'codeGridP9' },
+                { file: 'P10.html', id: 'codeGridP10' }
             ];
             for (const item of files) {
                 const el = document.getElementById(item.id);

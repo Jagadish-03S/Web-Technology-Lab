@@ -15,6 +15,12 @@ This repository organizes all lab experiments into modular, standalone web pages
 | **Module 2** | [`P2.html`](P2.html) | College Timetable | Complex HTML `<table>`, `<thead>`, `<tbody>`, `rowspan`, `colspan`, CSS styling |
 | **Module 3** | [`P3.html`](P3.html) & [`P3.CSS`](P3.CSS) | CSS Selectors Showcase | Element, class, ID, adjacent sibling (`+`), child (`>`), attribute (`[lang]`, `[datetime]`), `:hover`, `::first-letter` |
 | **Module 4** | [`P4.html`](P4.html) | Student Registration Form | HTML5 Form controls (`text`, `email`, `password`, `radio`, `checkbox`, `select`, `textarea`), validation |
+| **Module 5** | [`P5.html`](P5.html) | The Daily Chronicle (Newspaper) | Semantic HTML5 layout (`<header>`, `<nav>`, `<section>`, `<article>`, `<aside>`, `<figure>`, `<footer>`) |
+| **Module 6** | [`P6.html`](P6.html) | Simple Calculator | HTML, CSS Grid, JavaScript arithmetic, `%`, `x^y`, `√`, `x²`, clear |
+| **Module 7** | [`P7.html`](P7.html) | JSON/CSV Converter & Hash Generator | `JSON.parse`, Date conversion, JSON↔CSV, CryptoJS SHA-256 hashing |
+| **Module 8** | [`P8.html`](P8.html), [`P8/index.php`](P8/index.php), [`P8/student_records.php`](P8/student_records.php), [`P8/weblab.sql`](P8/weblab.sql) | PHP Visitor Counter & Student Record Sorting | PHP file counter, MySQL student table, selection sort by USN, plus live browser simulation |
+| **Module 9** | [`P9.html`](P9.html) | jQuery Append, Animate & Color Change | jQuery `.append()`, `.animate()`, dynamic RGB color transition |
+| **Module 10** | [`P10.html`](P10.html) | JavaScript with AJAX | Simulated AJAX operations, `$.Deferred()`, `getJSON()`, `$.parseJSON()` |
 
 ---
 
